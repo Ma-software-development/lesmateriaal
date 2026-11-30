@@ -9,12 +9,12 @@
 
 Onderzoeksvragen
 
-Welk spel heb je onderzocht?
-Wat is het doel van het spel?
-Hoe werkt de gameplay? Welke mechanics worden gebruikt?
-Hoe ziet het speelveld eruit?
-Wat maakt het spel leuk of uitdagend?
-Welke onderdelen wil je gebruiken als inspiratie voor je eigen spel?
+- Welk spel heb je onderzocht?
+- Wat is het doel van het spel?
+- Hoe werkt de gameplay? Welke mechanics worden gebruikt?
+- Hoe ziet het speelveld eruit?
+- Wat maakt het spel leuk of uitdagend?
+- Welke onderdelen wil je gebruiken als inspiratie voor je eigen spel?
 
 Voeg afbeeldingen of links toe om je onderzoek en inspiratie te laten zien.
 
