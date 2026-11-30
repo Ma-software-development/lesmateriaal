@@ -1,5 +1,27 @@
 # Les 2.1 Week 2 – Forces & collision
 
+
+1. **GitHub & README** – Controleer of alles goed staat.
+2. **Onderzoek & inspiratie** – Onderzoek een Peggle-achtig spel en leg je bevindingen vast.
+3. **Spelconcept** – Werk je concept uit volgens het [voorbeeldconcept Fruity Peggle](https://github.com/Ma-software-development/lesmateriaal/blob/main/M2/GDV/Les_1_1_KV/Lesmateriaal/Voorbeeldconcept_FruityPeggle.md) en voeg het toe aan je README.
+4. **Levelschets** – Maak je schets en voeg deze toe aan je README.
+5. **Inleveren** – Commit, push en lever je GitHub-link in via Simulize.
+
+Onderzoeksvragen
+
+Welk spel heb je onderzocht?
+Wat is het doel van het spel?
+Hoe werkt de gameplay? Welke mechanics worden gebruikt?
+Hoe ziet het speelveld eruit?
+Wat maakt het spel leuk of uitdagend?
+Welke onderdelen wil je gebruiken als inspiratie voor je eigen spel?
+
+Voeg afbeeldingen of links toe om je onderzoek en inspiratie te laten zien.
+
+**Deadline: einde van de les.**
+
+**Alles afgerond?** Ga verder met de GitHub-opdracht *Week 2 – Forces & Collision*.
+
 ## Doel van deze week
 Je maakt een bal die je met AddForce kunt afschieten.  
 Je onderzoekt hoe kracht, richting, massa en bounciness invloed hebben op de beweging van de bal.  
