@@ -134,11 +134,11 @@ Voeg nu een `Rigidbody2D` component en een `CircleCollider2D` toe.
 
 ![add components](../src/2_2_add_RB_CC.gif)
 
-Maak ook een nieuw mapje `Materials` aan in je `Assets` folder. Maak hier een `Physics Material` aan.
+Maak ook een nieuw mapje `Materials` aan in je `Assets` folder. Maak hier een `Physics Material 2D` aan.
 
 ![physics material](../src/2_2_physics.png)
 
-Sleep deze `physics material` in het `material` veld van je `Ridigbody 2D` component.
+Sleep deze `physics material 2D` in het `material` veld van je `Ridigbody 2D` component.
 
 ![drag material](../src/2_2_add_material_to_rigidbody.gif)
 
