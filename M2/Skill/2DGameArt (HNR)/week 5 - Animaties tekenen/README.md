@@ -90,8 +90,8 @@ Houd de canvasgrootte van projectielen klein en consistent, bijvoorbeeld 16x16 o
 
 Maak in tweetallen:
 
-1. Player-animaties: `idle`, `walk`, `jump`, `shoot`.
-2. Boss-animaties: `idle`, `walk`, `shoot`.
+1. Player-animaties: `idle`, `walk`, `jump`, `shoot` (& `Death` als bonus).
+2. Boss-animaties: `idle`, `walk`, `shoot` (& `Death` als bonus).
 3. Twee projectiel-animaties (één voor de player, één voor de boss).
 
 ---
