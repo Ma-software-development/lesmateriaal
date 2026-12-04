@@ -65,24 +65,28 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Een Unity scene met een speelbaar level van eigen tiles.
 
-### Week 7 – Animaties implementeren in Unity
+### Week 7 – [Animaties implementeren in Unity](./week%207%20-%20Animaties%20in%20Unity/README.md)
 
 **Doel:** De getekende animaties werkend krijgen in de game.
 **Inhoud:**
 
 - Animator Controller opzetten.
-- Lopen en springen implementeren voor de player.
-
-**Oplevering:** Een character die kan lopen en springen in Unity.
-
-### Week 8 – Bossfight
-
-**Doel:** Interactie tussen player en boss toevoegen.
-**Inhoud:**
-
-- Schieten implementeren voor zowel player als boss.
+- Animaties implementeren voor de speler en boss.
+- Projectielen implementeren.
+- Gebruik maken van de aangeleverde scripts.
 
 **Oplevering:** Een werkende bossfight-mechanic.
+
+### Week 8 – Geluiden
+
+**Doel:** Geluiden zoeken en implementeren.
+**Inhoud:**
+
+- Geluiden zoeken op freesound.org.
+- Geluiden implementeren
+- Scripten en aanroepen van de geluiden op het juiste moment.
+
+**Oplevering:** Een werkende bossfight-mechanic, met geluiden.
 
 ### Week 9 – Afwerking
 
@@ -90,6 +94,6 @@ Les vervalt (introductiekamp).
 **Inhoud:**
 
 - Polish van de bossfight (balans, feedback, effecten).
-- Laatste fixes aan level en art.
+- Laatste fixes aan leveldesign, art en sounds.
 
 **Oplevering:** Een afgerond, speelbaar level met werkende bossfight.
