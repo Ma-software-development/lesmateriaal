@@ -62,7 +62,9 @@ Teken een korte animatie (2-4 frames) voor:
 
 Houd de canvasgrootte van projectielen klein en consistent, bijvoorbeeld 16x16 of 32x32.
 
-![](../gfx/0504.gif)
+![projectiel](../gfx/0504.png)
+![animation](../gfx/0504.gif)
+
 
 ---
 
