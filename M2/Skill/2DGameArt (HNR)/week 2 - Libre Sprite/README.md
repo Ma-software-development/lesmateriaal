@@ -1,4 +1,4 @@
-# Week 2 – LibreSprite downloaden, installeren en verkennen
+# Week 2 – les 1 : LibreSprite downloaden, installeren en verkennen
 
 ## Doel
 

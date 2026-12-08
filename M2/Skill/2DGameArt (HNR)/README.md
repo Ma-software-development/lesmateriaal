@@ -14,7 +14,7 @@ Aan het einde van de reeks kun je met een eigen gemaakte game character door je 
 
 Les vervalt (introductiekamp).
 
-### Week 2 – [Opstarten & hoofdpersonages](./week%202%20-%20Libre%20Sprite/README.md)
+### Week 2 Les 1:– [Opstarten & hoofdpersonages](./week%202%20-%20Libre%20Sprite/README.md)
 
 **Doel:** LibreSprite leren installeren en gebruiken.
 **Inhoud:**
@@ -25,7 +25,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Sprite van de main character en de boss.
 
-### Week 3 – [Achtergrond en props](./week%203%20-%20Achtergrond%20en%20Props/README.md)
+### Week 3 Les 2:– [Achtergrond en props](./week%203%20-%20Achtergrond%20en%20Props/README.md)
 
 **Doel:** De wereld rondom je characters vormgeven.
 **Inhoud:**
@@ -35,7 +35,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Achtergrond- en propsprites.
 
-### Week 4 – [Level tiles](./week%204%20-%20tile%20map%20in%20Unity/README.md)
+### Week 4 Les 3:– [Level tiles](./week%204%20-%20tile%20map%20in%20Unity/README.md)
 
 **Doel:** Een herbruikbare tileset maken voor je level.
 **Inhoud:**
@@ -44,7 +44,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Een set level tiles.
 
-### Week 5 – [Animaties tekenen](./week%205%20-%20Animaties%20tekenen/README.md)
+### Week 5 Les 4:– [Animaties tekenen](./week%205%20-%20Animaties%20tekenen/README.md)
 
 **Doel:** Characters tot leven brengen met animaties.
 **Inhoud:**
@@ -55,7 +55,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Animatie-sprites (spritesheets) van player en boss.
 
-### Week 6 – Level bouwen in Unity
+### Week 6 Les 5:– Level bouwen in Unity
 
 **Doel:** De getekende tiles gebruiken om een level te bouwen.
 **Inhoud:**
@@ -65,7 +65,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Een Unity scene met een speelbaar level van eigen tiles.
 
-### Week 7 – [Animaties implementeren in Unity](./week%207%20-%20Animaties%20in%20Unity/README.md)
+### Week 7 Les 6:– [Animaties implementeren in Unity](./week%207%20-%20Animaties%20in%20Unity/README.md)
 
 **Doel:** De getekende animaties werkend krijgen in de game.
 **Inhoud:**
@@ -77,7 +77,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Een werkende bossfight-mechanic.
 
-### Week 8 – Geluiden
+### Week 8 Les 7: – Geluiden
 
 **Doel:** Geluiden zoeken en implementeren.
 **Inhoud:**

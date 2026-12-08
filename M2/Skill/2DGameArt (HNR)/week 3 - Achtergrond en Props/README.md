@@ -1,4 +1,4 @@
-# Week 3 – Achtergrond en Props tekenen
+# Week 3 – Les 2: Achtergrond en Props tekenen
 
 ## Doel
 
