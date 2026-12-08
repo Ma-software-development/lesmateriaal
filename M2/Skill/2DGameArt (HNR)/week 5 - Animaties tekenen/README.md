@@ -1,4 +1,4 @@
-# Week 5 – Animaties tekenen
+# Week 5 Les 4: – Animaties tekenen
 
 ## Doel
 

@@ -1,4 +1,4 @@
-# Week 7 – Animaties implementeren in Unity
+# Week 7 Les 6: – Animaties implementeren in Unity
 
 ## Doel
 
