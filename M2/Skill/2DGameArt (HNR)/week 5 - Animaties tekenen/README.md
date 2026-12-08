@@ -62,7 +62,9 @@ Teken een korte animatie (2-4 frames) voor:
 
 Houd de canvasgrootte van projectielen klein en consistent, bijvoorbeeld 16x16 of 32x32.
 
-![](../gfx/0504.gif)
+![projectiel](../gfx/0504.png)
+![animation](../gfx/0504.gif)
+
 
 ---
 
@@ -90,8 +92,8 @@ Houd de canvasgrootte van projectielen klein en consistent, bijvoorbeeld 16x16 o
 
 Maak in tweetallen:
 
-1. Player-animaties: `idle`, `walk`, `jump`, `shoot`.
-2. Boss-animaties: `idle`, `walk`, `shoot`.
+1. Player-animaties: `idle`, `walk`, `jump`, `shoot` (& `Death` als bonus).
+2. Boss-animaties: `idle`, `walk`, `shoot` (& `Death` als bonus).
 3. Twee projectiel-animaties (één voor de player, één voor de boss).
 
 ---

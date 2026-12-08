@@ -131,12 +131,14 @@ Een tile moet precies 1 grid cel vullen, anders lopen je tiles niet mooi aan elk
 
 Maak samen met je tweetal een Unity-scene met een werkend tilemap-level, gebouwd uit je eigen tiles. Zorg voor minimaal een background- en een ground-laag, en controleer of de collision op de ground-laag werkt met een `TestBall`. Leg het resultaat vast als gif of video.
 
+Minimaal 2 lagen waarbij 1 laag collision heeft met de player en boss en 1 laag is voor bomen, planten en props. Hier kunnen de player en boss achterlangs lopen.
+
 ---
 
 ## Oplevering
 
 1. Een werkend Tilemap-level gebouwd uit je eigen tiles.
-2. Minimaal een background- en een ground-laag.
-3. Werkende collision op de ground-laag.
+2. Minimaal een background-, een platform-laag en een props-laag.
+3. Werkende collision op de platform-laag.
 
 Lever een gifje of video van je level en toon aan dat de collision werkt. Lever deze gif of video in op **Simulise**.
