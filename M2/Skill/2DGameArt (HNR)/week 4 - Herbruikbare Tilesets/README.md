@@ -1,4 +1,4 @@
-# Week 4 – Herbruikbare Tilesets
+# Week 4 – Les 3: Herbruikbare Tilesets
 
 ## Doel
 
