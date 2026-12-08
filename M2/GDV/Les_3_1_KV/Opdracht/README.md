@@ -7,11 +7,11 @@ In deze opdracht bouw je de kern van jouw Peggle-spel. Je maakt een Peggle die r
 
 Het minimale resultaat is een Peggle die geraakt kan worden, punten oplevert en automatisch verdwijnt wanneer de hits op zijn. Dit moet zichtbaar zijn in jouw spel: de score moet correct oplopen en de Peggle moet op het juiste moment verdwijnen.
 
-Je werkt in duo’s zodat jullie deze mechanic gezamenlijk kunnen ontwikkelen. Jullie bespreken hoe jullie de oplossing opzetten, welke logica jullie gebruiken en welke stappen nodig zijn om de mechanic goed te laten werken. Jullie kunnen elkaar helpen, verschillende keuzes vergelijken en samen oplossen wat niet meteen lukt.
-Iedere student bouwt wel in een eigen Unity-project. De kern van de mechanic is hetzelfde, maar de uitwerking mag per persoon verschillen in stijl of details.
+Je werkt zelfstandig in je eigen Unity-project. Bedenk welke logica je nodig hebt, hoe je de mechanic opbouwt en hoe je deze koppelt aan de ScoreManager. De kern van de mechanic is voor iedereen hetzelfde, maar de uitwerking mag verschillen in stijl en functionaliteit.
 
-Aan het einde van de opdracht controleren jij en je duo-partner samen of jullie Peggles reageren op hits, punten doorgeven en verdwijnen wanneer de hits op zijn. Daarna maakt elke student een korte GIF van de eigen mechanic en voegt deze toe aan de README, samen met een korte uitleg.
+Aan het einde van de opdracht test je of jouw Peggles correct reageren op hits, punten doorgeven en verdwijnen wanneer de hits op zijn. Probeer hierbij verschillende aantallen hits en scorewaardes uit.
 
+Maak vervolgens een korte GIF waarin je laat zien dat jouw mechanic werkt. Voeg deze toe aan je README, samen met een korte uitleg over hoe je de mechanic hebt opgebouwd.
 
 ---
 
