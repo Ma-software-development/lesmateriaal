@@ -55,7 +55,7 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Animatie-sprites (spritesheets) van player en boss.
 
-### Week 6 Les 5:– Level bouwen in Unity
+### Week 6 Les 5:– [Level bouwen in Unity](./week%206%20-%20tile%20map%20in%20Unity/README.md)
 
 **Doel:** De getekende tiles gebruiken om een level te bouwen.
 **Inhoud:**
@@ -77,23 +77,15 @@ Les vervalt (introductiekamp).
 
 **Oplevering:** Een werkende bossfight-mechanic.
 
-### Week 8 Les 7: – Geluiden
+### Week 8 Les 7: – [Geluid, afwerking en een build maken](./week%208%20-%20Build,%20Geluid%20en%20Afwerking/README.md)
 
-**Doel:** Geluiden zoeken en implementeren.
+**Doel:** De bossfight afmaken en opleveren als een echt spel.
 **Inhoud:**
 
-- Geluiden zoeken op freesound.org.
-- Geluiden implementeren
+- Geluiden zoeken op freesound.org en implementeren.
 - Scripten en aanroepen van de geluiden op het juiste moment.
+- Polish van de bossfight (balans, feedback, effecten) en laatste fixes aan leveldesign, art en sounds.
+- Build Settings en Player Settings instellen.
+- Een standalone build maken en testen.
 
-**Oplevering:** Een werkende bossfight-mechanic, met geluiden.
-
-### Week 9 – Afwerking
-
-**Doel:** De bossfight en het level oppoetsen.
-**Inhoud:**
-
-- Polish van de bossfight (balans, feedback, effecten).
-- Laatste fixes aan leveldesign, art en sounds.
-
-**Oplevering:** Een afgerond, speelbaar level met werkende bossfight.
+**Oplevering:** Een werkende, afgeronde bossfight-mechanic met geluid, als standalone Unity-build.
