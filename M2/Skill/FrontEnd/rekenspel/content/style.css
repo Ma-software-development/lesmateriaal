@@ -1,0 +1,12 @@
+
+
+#container{
+    width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #6cb23e;
+    height: 50vh;
+    justify-content: left;
+    align-items: center;
+    border:2px solid #000;
+};
