@@ -71,7 +71,27 @@ Een tile moet precies 1 grid cel vullen, anders lopen je tiles niet mooi aan elk
 
 ---
 
-## Stap 5 – Level schilderen
+## Stap 5 – Camera en scene instellen op 1024 x 768 pixels
+
+1. Open de **Game** view (tab naast de Scene view).
+2. Klik op het dropdown-menu met **Free Aspect** > **+** en maak onder **Fixed Resolution** een nieuwe resolutie aan:
+   - **Width**: `1024`
+   - **Height**: `768`
+   - Klik op **Add** en selecteer daarna `1024x768`.
+![alt text](../gfx/0802.png)
+
+3. Selecteer de **Main Camera** in de Hierarchy en zet de **Projection** op `Orthographic`.
+![alt text](../gfx/0803.png)
+
+4. Zet de **Size** van de camera op `768 / (2 × Pixels Per Unit)`. Bij 32 Pixels Per Unit is dat dus `12`. Zo past 1 tile precies op 32 schermpixels.
+
+![alt text](../gfx/0804.png)
+
+5. Controleer in de Game view of het level goed in beeld past.
+
+---
+
+## Stap 6 – Level schilderen
 
 1. Selecteer de juiste Tilemap in de Hierarchy (bijv. `Tilemap_Ground`) zodat je daar op tekent.
 2. Kies in het Tile Palette venster het gereedschap:
@@ -86,7 +106,7 @@ Een tile moet precies 1 grid cel vullen, anders lopen je tiles niet mooi aan elk
 
 ---
 
-## Stap 6 – Collision toevoegen
+## Stap 7 – Collision toevoegen
 
 1. Selecteer de Tilemap waar de speler tegenaan moet botsen (bijv. `Tilemap_Ground`).
 2. Voeg de volgende componenten toe via **Add Component**:
@@ -100,7 +120,7 @@ Een tile moet precies 1 grid cel vullen, anders lopen je tiles niet mooi aan elk
 
 ---
 
-## Stap 7 – Collision testen
+## Stap 8 – Collision testen
 
 1. Maak een test-object: rechtsklik in de **Hierarchy** > **2D Object > Sprites > Circle**.
 2. Hernoem het object naar bijvoorbeeld `TestBall` en zet het via de **Transform** boven je level, zodat het naar beneden kan vallen.
@@ -109,7 +129,7 @@ Een tile moet precies 1 grid cel vullen, anders lopen je tiles niet mooi aan elk
 5. Druk op **Play**.
 6. Controleer of `TestBall` naar beneden valt en blijft liggen op `Tilemap_Ground`, in plaats van erdoorheen te vallen.
 7. Werkt de collision niet zoals verwacht? Controleer dan het volgende:
-   - Staat bij de `Tilemap Collider 2D` de **Composite Operation** op `Merge` (zie Stap 6)?
+   - Staat bij de `Tilemap Collider 2D` de **Composite Operation** op `Merge` (zie Stap 7)?
    - Heeft de Tilemap een `Rigidbody 2D` met **Body Type** op `Static`?
    - Heeft `TestBall` zowel een `Rigidbody 2D` als een `Circle Collider 2D`?
    - Staat `TestBall` bij het starten van Play Mode echt boven het level en niet erin vast?
